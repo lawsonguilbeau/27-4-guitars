@@ -1,38 +1,70 @@
-# create-svelte
+# 27Four Guitars
 
-Everything you need to build a Svelte project, powered by [`create-svelte`](https://github.com/sveltejs/kit/tree/main/packages/create-svelte).
+27Four Guitars is a custom guitar showcase and consultation website for a South Carolina-based luthier. It includes a responsive home page, available-guitar listings, gallery lightboxes, an about page, newsletter signup, and custom-order/contact forms.
 
-## Creating a project
+**Live site:** [27Four Guitars](https://www.27fourguitars.com/)
 
-If you're seeing this, you've probably already done this step. Congrats!
+## Project Overview & Screenshot/GIF
 
-```bash
-# create a new project in the current directory
-npm create svelte@latest
+The site presents 27Four Guitars' hand-built instruments, recent work, testimonials, custom-build process, and contact options. Newsletter subscriptions and custom-guitar requests are persisted through Supabase, while consultation requests can also trigger a Gmail notification through Nodemailer.
 
-# create a new project in my-app
-npm create svelte@latest my-app
-```
+<!-- Screenshot/GIF placeholder: Add an image or GIF here in a future update. -->
 
-## Developing
+## Tech Stack
 
-Once you've created a project and installed dependencies with `npm install` (or `pnpm install` or `yarn`), start a development server:
+- **Framework:** SvelteKit 2
+- **Frontend:** Svelte 4, Tailwind CSS 4, PostCSS
+- **Database/auth services:** Supabase
+- **Email:** Nodemailer
+- **Build/deployment:** Vite 5, Vercel adapter
+- **Node.js:** 18+ recommended
+- **TypeScript:** Optional; this project primarily uses JavaScript and Svelte components
+
+## Prerequisites
+
+- Node.js 18 or newer
+- npm
+- A Supabase project with `newsletter_subscribers` and `guitar_requests` tables
+- A Gmail account or app password if email notifications are enabled
+
+## Getting Started
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/lawsonguilbeau/27-4_Guitars.git
+   cd 27-4_Guitars
+   ```
+
+2. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+3. Create a `.env` file in the project root:
+
+   ```env
+   SUPABASE_URL=your_supabase_project_url
+   SUPABASE_ANON_KEY=your_supabase_anon_key
+   EMAIL_USER=your_gmail_address
+   EMAIL_PASS=your_gmail_app_password
+   ```
+
+4. Start the local development server:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Open the local URL printed by Vite, usually `http://localhost:5173`.
+
+## Available Scripts
 
 ```bash
 npm run dev
-
-# or start the server and open the app in a new browser tab
-npm run dev -- --open
-```
-
-## Building
-
-To create a production version of your app:
-
-```bash
 npm run build
+npm run preview
+npm run lint
+npm run format
 ```
-
-You can preview the production build with `npm run preview`.
-
-> To deploy your app, you may need to install an [adapter](https://kit.svelte.dev/docs/adapters) for your target environment.
