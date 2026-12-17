@@ -8,6 +8,9 @@
 
 The site presents 27Four Guitars' hand-built instruments, recent work, testimonials, custom-build process, and contact options. Newsletter subscriptions and custom-guitar requests are persisted through Supabase, while consultation requests can also trigger a Gmail notification through Nodemailer.
 
+
+<img width="1880" height="886" alt="20261217_175645" src="https://github.com/user-attachments/assets/2368981d-b2d1-4597-a612-c0ee02e88f16" />
+
 <!-- Screenshot/GIF placeholder: Add an image or GIF here in a future update. -->
 
 ## Tech Stack
