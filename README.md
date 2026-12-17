@@ -4,7 +4,7 @@
 
 **Live site:** [27Four Guitars](https://www.27fourguitars.com/)
 
-## Project Overview & Screenshot/GIF
+## Project Overview & Screenshot
 
 The site presents 27Four Guitars' hand-built instruments, recent work, testimonials, custom-build process, and contact options. Newsletter subscriptions and custom-guitar requests are persisted through Supabase, while consultation requests can also trigger a Gmail notification through Nodemailer.
 
